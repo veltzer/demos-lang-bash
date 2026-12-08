@@ -12,7 +12,6 @@ Wc
 basename
 cmd
 dev
-doesn
 expr
 fd
 hardcode
@@ -30,3 +29,7 @@ subfolders
 txt
 unix
 wget
+github
+gmail
+repo
+veltzer
